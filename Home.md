@@ -1,8 +1,8 @@
-## Items
+# Items
 
 ### Phosphore Dust
 
-It can be obtained with the Phosphore Ore.
+It can be obtained with the [Phosphore Ore](https://github.com/Azuxul/MoreLight/wiki/Phosphore-Ore).
 
 ### Phosphore Chunk and Advanced Phosphore Chunk
 
