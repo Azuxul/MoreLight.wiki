@@ -1,0 +1,1 @@
+Phosphore Ore is can find between 50 and 2 Y pos. Rarity is 4 per chunk.
